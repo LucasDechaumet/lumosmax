@@ -1,0 +1,10 @@
+build/
+.gradle/
+local.properties
+*.apk
+.kotlin/
+.DS_Store
+.idea/
+*.jks
+*.keystore
+outils/lumos.mp3
